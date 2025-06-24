@@ -1,5 +1,3 @@
-# Documentation
-
 This project is still in the prototyping phase, so functionality is limited.  
 Even though it’s public, I’ll keep this page updated with the current state.
 
