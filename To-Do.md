@@ -13,6 +13,7 @@ but I will try my best to keep this list current with regular updates.
 - Implement game logic (win/draw detection, player turns)  
 - Storing gamestates
 - Add score tracking and statistics  
+- Improve installation guide and add CONTRIBUTING.md
 
 ## Improvements
 - Improve UI with colors or special icons  
